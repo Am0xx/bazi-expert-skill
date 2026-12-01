@@ -6,7 +6,7 @@
 
 需要 Python 3 和 Git。把下面这段话发给你要安装技能的那台电脑上的 Codex：
 
-> 请从 https://github.com/wangsongqiao33-debug/bazi-expert-skill 安装 `bazi-expert`。将仓库克隆到我的用户技能目录 `~/.agents/skills/bazi-expert`，用 Python 安装该目录 `requirements.txt` 里的依赖，然后用 README 的虚构输入跑一遍排盘脚本。
+> 请从 https://github.com/Am0xx/bazi-expert-skill 安装 `bazi-expert`。将仓库克隆到我的用户技能目录 `~/.agents/skills/bazi-expert`，用 Python 安装该目录 `requirements.txt` 里的依赖，然后用 README 的虚构输入跑一遍排盘脚本。
 
 安装后，在 Codex 会话里输入 `$bazi-expert`，先用虚构出生信息试用。若技能列表没有刷新，重启 Codex。
 
